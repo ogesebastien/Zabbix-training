@@ -1,0 +1,1 @@
+FROM zabbix/zabbix-web-nginx-pgsql:7.0-ubuntu-latest
